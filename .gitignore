@@ -1,0 +1,9 @@
+# Build outputs
+bin/
+*.o
+*.d
+*.so
+*.so.tmp
+core
+vgcore.*
+*.log
